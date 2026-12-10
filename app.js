@@ -117,6 +117,14 @@
   }));
 
   /* Formulario → WhatsApp */
+  /* Mapa: Google solo se carga cuando la visita lo pide */
+  const mapa = $('#mapa');
+  mapa.querySelector('button').addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.title = 'Mapa: Harizki en Antzuola'; f.referrerPolicy = 'no-referrer-when-downgrade'; f.src = mapa.dataset.src;
+    mapa.replaceChildren(f);
+  });
+
   $('#formulario').addEventListener('submit', e => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(e.target));
