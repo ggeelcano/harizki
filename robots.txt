@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harizkimuebles.es/sitemap.xml
